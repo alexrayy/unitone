@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  backup:
+    image: my-backup-image
+    volumes:
+      - /home/devops/projects:/home/devops/projects
+      - /home/devops/backups:/backups
+    restart: "no"
